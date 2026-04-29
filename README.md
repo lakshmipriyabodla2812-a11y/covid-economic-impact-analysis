@@ -36,7 +36,7 @@ This project explores the relationship between COVID-19 spread, government respo
 
 \## 📁 Dataset
 
-
+⚠️ The raw dataset is not included due to file size. Download owid-covid-data.csv from Kaggle and place it in the data/ folder before running the notebook.
 
 \* Source: Our World in Data (OWID)
 
